@@ -1,0 +1,27 @@
+Licença de Uso Gratuito — SEI (Seu Espaço Inteligente)
+Copyright (c) 2026 IES — Inovando, Evoluindo Sempre. Todos os direitos reservados.
+
+1. Uso permitido:
+   É concedida permissão gratuita a qualquer pessoa física ou jurídica para
+   acessar, baixar e utilizar o aplicativo SEI para fins pessoais, educacionais
+   ou profissionais.
+
+2. Restrições:
+   Sem autorização prévia por escrito da IES, não é permitido:
+   - Comercializar, revender ou oferecer o SEI (original ou modificado) como
+     serviço pago ou produto próprio;
+   - Remover ou ocultar os avisos de autoria, marca (SEI / IES) e créditos;
+   - Redistribuir versões modificadas sob o nome SEI ou como produto concorrente.
+
+3. Isenção de garantias:
+   O software é fornecido "no estado em que se encontra", sem garantias de
+   qualquer tipo. Os dados são armazenados localmente no dispositivo do usuário,
+   sendo de sua responsabilidade manter backups periódicos.
+
+Contato comercial e licenciamento: ies.soluc@gmail.com
+
+-------------------------------------------------------------------------------
+Componentes de terceiros embutidos neste aplicativo:
+- EasyMDE (Licença MIT)
+- DOMPurify (Licença Apache-2.0 / MPL-2.0)
+- PDF.js (Licença Apache-2.0)

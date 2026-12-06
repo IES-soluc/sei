@@ -1,0 +1,311 @@
+{
+  "categorias": [
+    "Dados",
+    "Diversão",
+    "Estudos",
+    "Mídia",
+    "Produtividade",
+    "Segurança",
+    "Utilitários",
+    "Visualização"
+  ],
+  "plugins": [
+    {
+      "id": "aipim",
+      "nome": "AIPIM",
+      "versao": "5.0.1",
+      "icone": "👾",
+      "categoria": "Diversão",
+      "descricao": "Mascote pixel art vivo com inteligência artificial",
+      "arquivo": "aipim.js"
+    },
+    {
+      "id": "apontamento-horas",
+      "nome": "Controle de Horas",
+      "versao": "1.0",
+      "icone": "⏱️",
+      "categoria": "Produtividade",
+      "descricao": "Cronômetro por projeto ou cliente com cálculo automático por valor/hora, histórico persistido em SEI.storage e exportação em tabela pronta para faturamento/orçamento.",
+      "arquivo": "apontamento-horas.js"
+    },
+    {
+      "id": "auditor-grafo",
+      "nome": "Auditor do Grafo",
+      "versao": "2.0",
+      "icone": "🔗",
+      "categoria": "Produtividade",
+      "descricao": "Varre o workspace para encontrar links quebrados ([[fantasmas]]), notas órfãs e vazias, abrindo qualquer nota em 1 toque (SEI.openNote) ou criando notas faltantes.",
+      "arquivo": "auditor-grafo.js"
+    },
+    {
+      "id": "calculadora-cientifica",
+      "nome": "Calculadora Científica",
+      "versao": "1.0",
+      "icone": "🧮",
+      "categoria": "Utilitários",
+      "descricao": "Calculadora científica completa (DEG/RAD, trigonometria, log, potências, fatorial, histórico e botão para inserir o resultado direto na nota).",
+      "arquivo": "calculadora-cientifica.js"
+    },
+    {
+      "id": "calculadora-financeira",
+      "nome": "Financeira e Conversor",
+      "versao": "1.1",
+      "icone": "💰",
+      "categoria": "Utilitários",
+      "descricao": "Juros compostos, parcelamento (Tabela Price), regra de três/porcentagem e conversor de medidas (incluindo hectares, alqueires e arrobas) com layout responsivo mobile e inserção na nota.",
+      "arquivo": "calculadora-financeira.js"
+    },
+    {
+      "id": "calendario-habitos",
+      "nome": "Calendário e Hábitos",
+      "versao": "2.0",
+      "icone": "📅",
+      "categoria": "Produtividade",
+      "descricao": "Calendário mensal integrado às notas diárias (abre ou cria YYYY-MM-DD via SEI.openNote), rastreador de hábitos com streak salvo em SEI.storage e resumo mensal.",
+      "arquivo": "calendario-habitos.js"
+    },
+    {
+      "id": "cofre-cripto",
+      "nome": "Cofre Cripto (AES-256)",
+      "versao": "1.0",
+      "icone": "🔐",
+      "categoria": "Segurança",
+      "descricao": "Criptografe e descriptografe trechos sensíveis com senha usando AES-GCM 256-bit (Web Crypto nativo 100% offline) e detecte blocos trancados direto da nota aberta.",
+      "arquivo": "cofre-cripto.js"
+    },
+    {
+      "id": "comparador-diff",
+      "nome": "Comparador de Textos",
+      "versao": "1.0",
+      "icone": "🔀",
+      "categoria": "Utilitários",
+      "descricao": "Compara duas notas do SEI (ou nota atual vs. texto colado) linha por linha, destacando adições e remoções e exportando o relatório em Markdown.",
+      "arquivo": "comparador-diff.js"
+    },
+    {
+      "id": "editor-imagem",
+      "nome": "Editor de Imagem (Paint)",
+      "versao": "1.1",
+      "icone": "🎨",
+      "categoria": "Mídia",
+      "descricao": "Desenho livre offline com pincel, borracha, formas, texto, abrir imagem do aparelho, desfazer, baixar PNG e inserir leve (WebP/JPEG) na nota.",
+      "arquivo": "editor-imagem.js"
+    },
+    {
+      "id": "editor-planilha",
+      "nome": "Editor de Planilha",
+      "versao": "1.0",
+      "icone": "📊",
+      "categoria": "Dados",
+      "descricao": "Planilha offline com fórmulas (=SOMA, =MEDIA, =MIN, =MAX, =CONT, operações entre células), importar/exportar CSV e inserir como tabela Markdown na nota.",
+      "arquivo": "editor-planilha.js"
+    },
+    {
+      "id": "estatisticas-foco",
+      "nome": "Estatísticas e Foco",
+      "versao": "1.0",
+      "icone": "⏱️",
+      "categoria": "Produtividade",
+      "descricao": "Painel com tempo estimado de leitura, palavras, caracteres, tarefas pendentes/concluídas, top palavras, meta de palavras e modo foco sem distrações.",
+      "arquivo": "estatisticas-foco.js"
+    },
+    {
+      "id": "exportar-pdf",
+      "nome": "Exportar PDF e Impressão",
+      "versao": "1.0",
+      "icone": "🖨️",
+      "categoria": "Utilitários",
+      "descricao": "Formata a nota atual em layout de documento limpo (fonte, margens, cabeçalho e tabelas bem ajustadas) para salvar como PDF, imprimir ou baixar em HTML.",
+      "arquivo": "exportar-pdf.js"
+    },
+    {
+      "id": "flashcards",
+      "nome": "Flashcards Automáticos",
+      "versao": "1.0",
+      "icone": "🃏",
+      "categoria": "Estudos",
+      "descricao": "Extrai flashcards (P:/R: ou Pergunta :: Resposta) da nota aberta e gera novos cartões via SEI.askAI salvando em uma nova nota com SEI.createNote.",
+      "arquivo": "flashcards.js"
+    },
+    {
+      "id": "fluxo-caixa",
+      "nome": "Fluxo de Caixa",
+      "versao": "1.0",
+      "icone": "💳",
+      "categoria": "Dados",
+      "descricao": "Controle pessoal de entradas e saídas por mês e categoria salvo em SEI.storage, com resumo por categoria e exportação em tabela Markdown pronta para o Gerador de Gráficos.",
+      "arquivo": "fluxo-caixa.js"
+    },
+    {
+      "id": "gerador-graficos",
+      "nome": "Gerador de Gráficos",
+      "versao": "1.0",
+      "icone": "📊",
+      "categoria": "Visualização",
+      "descricao": "Cria gráficos de Barras, Linha ou Pizza/Rosca 100% offline em Canvas (importando tabelas Markdown da nota aberta ou digitando dados) para baixar PNG ou inserir na nota.",
+      "arquivo": "gerador-graficos.js"
+    },
+    {
+      "id": "gerador-senhas",
+      "nome": "Gerador de Senhas",
+      "versao": "1.0",
+      "icone": "🔑",
+      "categoria": "Segurança",
+      "descricao": "Gera senhas fortes e frases-chave memoráveis 100% offline usando crypto.getRandomValues, com cálculo real de entropia (bits) e cópia rápida.",
+      "arquivo": "gerador-senhas.js"
+    },
+    {
+      "id": "kanban-tarefas",
+      "nome": "Quadro Kanban",
+      "versao": "2.0",
+      "icone": "📌",
+      "categoria": "Produtividade",
+      "descricao": "Quadro Kanban visual (A Fazer / Fazendo / Feito) com sincronização bidirecional de checklists nas notas (SEI.updateNote), abertura direta (SEI.openNote) e persistência em SEI.storage.",
+      "arquivo": "kanban-tarefas.js"
+    },
+    {
+      "id": "limpador-texto",
+      "nome": "Limpador de Texto",
+      "versao": "1.0",
+      "icone": "🧹",
+      "categoria": "Utilitários",
+      "descricao": "Corrige quebras de linha de PDFs, remove espaços/linhas duplicadas, converte maiúsculas/minúsculas, extrai links/e-mails/telefones e aplica direto na nota aberta.",
+      "arquivo": "limpador-texto.js"
+    },
+    {
+      "id": "linha-do-tempo",
+      "nome": "Linha do Tempo (Timeline)",
+      "versao": "1.1",
+      "icone": "⏳",
+      "categoria": "Visualização",
+      "descricao": "Monte cronologias visuais com datas, marcos editáveis e status (concluído, em andamento, planejado), com prévia limpa e inserção em HTML ou Markdown.",
+      "arquivo": "linha-do-tempo.js"
+    },
+    {
+      "id": "localizar-substituir",
+      "nome": "Localizar e Substituir",
+      "versao": "1.0",
+      "icone": "🔎",
+      "categoria": "Produtividade",
+      "descricao": "Busca palavras ou frases na nota atual (ignorando maiúsculas/acentos ou palavra exata), navega entre ocorrências e substitui uma a uma ou todas de uma vez.",
+      "arquivo": "localizar-substituir.js"
+    },
+    {
+      "id": "mapa-mental",
+      "nome": "Mapa Mental e Fluxograma",
+      "versao": "1.1",
+      "icone": "🗺️",
+      "categoria": "Visualização",
+      "descricao": "Crie mapas mentais e fluxogramas com zoom por pinça (2 dedos), arraste livre do fundo, tela cheia, setas, PNG e exportação em imagem ou tópicos na nota.",
+      "arquivo": "mapa-mental.js"
+    },
+    {
+      "id": "matriz-decisao",
+      "nome": "Matriz de Decisão",
+      "versao": "1.0",
+      "icone": "⚖️",
+      "categoria": "Produtividade",
+      "descricao": "Compare opções com critérios ponderados (peso 1 a 5), calcule o ranking automático offline e exporte a tabela de decisão em Markdown para sua nota.",
+      "arquivo": "matriz-decisao.js"
+    },
+    {
+      "id": "matriz-eisenhower",
+      "nome": "Matriz de Eisenhower",
+      "versao": "2.0",
+      "icone": "🗂️",
+      "categoria": "Produtividade",
+      "descricao": "Priorize tarefas (das notas ou próprias) nos 4 quadrantes, conclua checkboxes direto nas notas (SEI.updateNote), abra a nota original (SEI.openNote) e salve em SEI.storage.",
+      "arquivo": "matriz-eisenhower.js"
+    },
+    {
+      "id": "modelos-notas",
+      "nome": "Modelos de Notas",
+      "versao": "1.0",
+      "icone": "📋",
+      "categoria": "Produtividade",
+      "descricao": "Biblioteca de templates prontos (Reunião, Estudo, Projeto, Diário) e modelos personalizados salvos localmente para inserir na nota em 1 toque.",
+      "arquivo": "modelos-notas.js"
+    },
+    {
+      "id": "orcamento-recibo",
+      "nome": "Orçamento e Recibo",
+      "versao": "1.0",
+      "icone": "🧾",
+      "categoria": "Dados",
+      "descricao": "Monte orçamentos ou recibos de pagamento com itens, quantidades, desconto e dados do emissor salvos localmente, prontos para inserir na nota ou exportar em PDF.",
+      "arquivo": "orcamento-recibo.js"
+    },
+    {
+      "id": "pomodoro",
+      "nome": "Timer Pomodoro",
+      "versao": "1.1",
+      "icone": "🍅",
+      "categoria": "Produtividade",
+      "descricao": "Cronômetro Pomodoro configurável (foco e pausa) com alerta sonoro offline, zerar contador de ciclos e timestamp completo (data e hora) na nota.",
+      "arquivo": "pomodoro.js"
+    },
+    {
+      "id": "qrcode-offline",
+      "nome": "QR Code Offline",
+      "versao": "1.0",
+      "icone": "📱",
+      "categoria": "Utilitários",
+      "descricao": "Gera QR Codes 100% offline (sem internet) para links, textos, redes Wi-Fi ou WhatsApp, com download em PNG e inserção direta na nota.",
+      "arquivo": "qrcode-offline.js"
+    },
+    {
+      "id": "referencias-abnt",
+      "nome": "Referências ABNT",
+      "versao": "1.0",
+      "icone": "📚",
+      "categoria": "Estudos",
+      "descricao": "Gera referências bibliográficas (ABNT NBR 6023) e citações no texto (NBR 10520) para livros, artigos, sites e TCCs, mantendo biblioteca ordenada em A–Z.",
+      "arquivo": "referencias-abnt.js"
+    },
+    {
+      "id": "revisao-espacada",
+      "nome": "Revisão Espaçada",
+      "versao": "1.0",
+      "icone": "🧠",
+      "categoria": "Estudos",
+      "descricao": "Agenda revisões de notas nos ciclos 1, 3, 7, 15 e 30 dias em SEI.storage, lista o que vence hoje e abre cada nota em 1 toque (SEI.openNote).",
+      "arquivo": "revisao-espacada.js"
+    },
+    {
+      "id": "sei-pet-ia",
+      "nome": "AIPIM — Assistente Inteligente Pixelado Mascote",
+      "versao": "5.0.2",
+      "icone": "👾",
+      "categoria": "Diversão",
+      "descricao": "AIPIM (Assistente Inteligente Pixelado Mascote): seu companheiro vivo em pixel art no SEI, com humor dinâmico, personalidade, habilidades, reações táteis e sonoras, loja completa, 34 jogos (procedurais, banco IA 5 dias e 9 jogos de IA com setup) e mente cognitiva integrada às suas notas.",
+      "arquivo": "sei-pet-ia.js"
+    },
+    {
+      "id": "simulado-quiz",
+      "nome": "Simulado e Quiz",
+      "versao": "1.0",
+      "icone": "📝",
+      "categoria": "Estudos",
+      "descricao": "Cria simulados de múltipla escolha a partir da nota aberta (formato manual ou gerado via SEI.askAI), corrige na hora e registra desempenho.",
+      "arquivo": "simulado-quiz.js"
+    },
+    {
+      "id": "sumario-nota",
+      "nome": "Sumário da Nota",
+      "versao": "1.0",
+      "icone": "📑",
+      "categoria": "Produtividade",
+      "descricao": "Lista todos os títulos (#, ##, ###) da nota aberta para navegar com 1 toque (em leitura ou edição) e inserir um índice estruturado na nota.",
+      "arquivo": "sumario-nota.js"
+    },
+    {
+      "id": "voz-ditado-leitura",
+      "nome": "Voz — Ditado e Leitura",
+      "versao": "1.0",
+      "icone": "🎙️",
+      "categoria": "Mídia",
+      "descricao": "Dite texto direto na nota usando o microfone do navegador e ouça a nota atual em voz alta com controle de velocidade e seleção de voz.",
+      "arquivo": "voz-ditado-leitura.js"
+    }
+  ]
+}
